@@ -1,0 +1,55 @@
+body {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url("changecalculator.png");
+    background-size: cover; /* CRUCIAL: Scales the image to fill the entire space without distortion */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents tiling */
+    background-attachment: fixed; /* The background stays still as you scroll */
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-style: italic;
+}
+
+div {
+    text-align: center;
+    margin: 0.5rem;
+}
+
+input {
+    font-size: 1.2rem;
+    margin: 1.2rem 1.2rem;
+}
+
+button {
+    font-size: 1.5rem;
+    padding: 1.5rem 3rem;
+    margin: 1.5rem;
+}
+
+.input-group {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.2rem;
+    border: 0.1rem solid white;
+    border-radius: 0.5rem;
+    background-color: rgb(200, 200, 200);
+    background: transparent;
+}
+
+.calculation {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: 0.1rem solid white;
+    border-radius: 0.5rem;
+    background: transparent;
+}
+
+.remainder {
+    display: flex;
+    justify-content: space-around;
+    font-size: 1.5rem;
+}
+
